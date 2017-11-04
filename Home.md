@@ -1,3 +1,3 @@
-#Índice
-[Node JS](Node JS)
+#Índice  
+[[Node JS|Node JS]]
 
